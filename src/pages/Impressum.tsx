@@ -19,7 +19,7 @@ const TEXTS = {
     vatText: "Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:",
     copyrightTitle: "Urheberrechtliche Hinweise",
     copyrightText:
-      "Die Inhalte, Texte und Bilder dieser Website sind urheberrechtlich geschützt. Soweit nicht anders angegeben, liegen alle Rechte bei der DentoPoint GbR.",
+      "Die Inhalte, Texte und Bilder dieser Website sind urheberrechtlich geschützt. Soweit nicht anders angegeben, liegen alle Rechte bei der CKS VendWare GbR.",
     responsibleTitle: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
     addressAsAbove: "Anschrift wie oben",
     disputeTitle: "Streitbeilegung",
@@ -39,7 +39,7 @@ const TEXTS = {
     vatText: "Btw-identificatienummer conform § 27a van de Duitse omzetbelastingwet (Umsatzsteuergesetz):",
     copyrightTitle: "Auteursrecht",
     copyrightText:
-      "De inhoud, teksten en afbeeldingen van deze website zijn auteursrechtelijk beschermd. Tenzij anders vermeld, berusten alle rechten bij DentoPoint GbR.",
+      "De inhoud, teksten en afbeeldingen van deze website zijn auteursrechtelijk beschermd. Tenzij anders vermeld, berusten alle rechten bij CKS VendWare GbR.",
     responsibleTitle: "Verantwoordelijk voor de inhoud conform § 18 lid 2 MStV",
     addressAsAbove: "Adres zie boven",
     disputeTitle: "Geschillenbeslechting",
@@ -66,7 +66,7 @@ const Impressum = () => {
               {x.provider}
             </h2>
             <p>
-              DentoPoint GbR<br />
+              CKS VendWare GbR<br />
               {x.representedBy}<br />
               Olga Henriette Seifert<br />
               Michael Kassig<br />
