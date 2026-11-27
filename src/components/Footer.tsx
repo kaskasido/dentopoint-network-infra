@@ -63,7 +63,7 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-semibold text-sm mb-4">{t.footer.contactLabel}</h4>
             <p className="text-sm text-muted-foreground leading-relaxed mb-1">
-              CKS VendWare GbR<br />
+              CKS Vend GbR<br />
               Clarenbachstraße 2<br />
               50931 Köln
             </p>
